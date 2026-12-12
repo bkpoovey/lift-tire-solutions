@@ -1,5 +1,5 @@
 
-:root{--yellow:#ffc107;--dark:#12171b;--gray:#69727a;--light:#f4f6f7;--white:#fff}
+:root{--yellow:#7ED900;--dark:#12171b;--gray:#69727a;--light:#f4f6f7;--white:#fff}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:#151a1e;background:#fff;line-height:1.45}
 .wrap{width:min(1180px,92%);margin:auto}.site-header{position:sticky;top:0;background:#fff;z-index:20;border-bottom:1px solid #eceff1}.nav-wrap{min-height:104px;display:flex;align-items:center;gap:30px}.brand img{width:235px;display:block}.site-header nav{display:flex;gap:28px;margin-left:auto}.site-header a{text-decoration:none;color:#151a1e;font-weight:700}.top-cta,.btn{display:inline-block;border-radius:4px;padding:15px 23px;text-decoration:none;text-transform:uppercase;font-weight:800;border:0;cursor:pointer}.top-cta,.btn-yellow{background:var(--yellow);color:#111!important}.btn-dark{background:var(--dark);color:#fff!important}.btn-outline{border:2px solid #fff;color:#fff!important;background:rgba(0,0,0,.25)}
 .hero{position:relative;min-height:545px;background:#111;color:#fff;overflow:hidden}.hero-photo{position:absolute;inset:0 0 0 44%;background:url('./assets/hero-forklift.jpg') center/cover no-repeat}.hero-shade{position:absolute;inset:0;background:linear-gradient(90deg,#12171b 0 48%,rgba(18,23,27,.90) 55%,rgba(18,23,27,.05) 82%)}.hero-content{position:relative;z-index:2;padding:66px 0}.eyebrow{text-transform:uppercase;letter-spacing:.12em;font-weight:800;color:#5f6972}.hero .eyebrow{color:#d7dbde}.hero h1{font-size:clamp(48px,6.2vw,78px);line-height:.96;margin:.23em 0;max-width:760px}.hero h1 span,.yellow,.footer-tag span,.hero-tag span{color:var(--yellow)}.lede{font-size:20px;max-width:650px}.hero-actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}.hero-tag{position:absolute;z-index:3;right:4%;bottom:45px;font-size:28px;line-height:.9;font-weight:900;text-transform:uppercase;text-shadow:0 2px 8px #000}
@@ -239,7 +239,7 @@ footer{background:#12171b;color:#fff;padding:28px 0 18px}
   border-radius:50%;
   background:var(--yellow);
   border:4px solid #11171b;
-  box-shadow:0 0 0 4px rgba(255,193,7,.3);
+  box-shadow:0 0 0 4px rgba(126,217,0,.3);
 }
 .service-area-map{
   display:flex;
